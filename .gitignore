@@ -2,8 +2,9 @@
 venv/
 __pycache__/
 *.pyc
-.env
 local.db
 .pytest_cache/
 .coverage
 htmlcov/
+config.bat
+node_modules

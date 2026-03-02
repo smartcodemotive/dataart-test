@@ -6,6 +6,8 @@ from app.database import create_db_schema
 from app.routers import projects, users
 
 
+import utils.transport
+import utils.session
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     await create_db_schema()
